@@ -1,0 +1,121 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="MasterPage.master.cs" Inherits="AMF_MasterPage" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title></title>
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <link rel="stylesheet" href="style.css" media="screen">
+    <link rel="stylesheet" href="style.responsive.css" media="all">
+    <script src="jquery.js"></script>
+    <script src="script.js"></script>
+    <script src="script.responsive.js"></script>
+    <style>.art-content .art-postcontent-1 .layout-item-0 { padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }.art-content .art-postcontent-2 .layout-item-0 { padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }.art-content .post-layout-item-0 { margin-right: 10px;margin-bottom: 10px;margin-left: 10px;  }
+.art-content .post-layout-item-1 { border-spacing: 10px 0px; border-collapse: separate;  }
+.art-content .post-layout-item-2 { color: #A0B5BA; background: ; padding-right: 10px;padding-left: 10px;  }
+.art-content .post-layout-item-3 { color: #CAD5D8; background: #42565C; padding-right: 10px;padding-left: 10px;  }
+.ie7 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+.ie6 .art-post .art-layout-cell {border:none !important; padding:0 !important; }
+
+</style>
+</head>
+<body>
+    <form id="form1" runat="server">
+<div id="art-main">
+<header class="art-header">
+
+    <div class="art-shapes">
+        
+            </div>
+
+<h1 class="art-headline">
+    <a href="/">OZO Co.</a>
+</h1>
+<h2 class="art-slogan">FOR MOBLE SERVESE</h2>
+                
+</header>
+<center>
+<nav class="art-nav">
+    <ul class="art-hmenu"><li><a href="login.aspx" >Log in</a></li><li><a href="SignUp.aspx">Register</a></li><li><a href="" >Main menu</a></li><li><a href="Sales.aspx">Buying</a><ul><li><a href="AllCat.aspx">New</a></li><li><a href="All_Used.aspx">Used</a></li></ul></li><li><a href="All_Access_Cat.aspx">Accessories</a></li><li><a href="Main_login.aspx">Maintenance</a></li><li><a href="Shopping_Cart.aspx">Shopping Cart</a></li></ul> 
+    </nav>
+    </center>
+<div class="art-sheet clearfix">
+            <div class="art-layout-wrapper">
+                <div class="art-content-layout">
+                    <div class="art-content-layout-row">
+                        <div class="art-layout-cell art-content"><div class="art-block clearfix">
+                            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+                                </asp:ContentPlaceHolder>
+</div>
+</div>
+                        <div class="art-layout-cell art-sidebar1"><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">Search</h3>
+        </div>
+        <div class="art-blockcontent"><div>
+    <input type="text" value="" name="s" />&nbsp;
+  </div></div>
+</div><div class="art-vmenublock clearfix">
+        <div class="art-vmenublockheader">
+            <h3 class="t">Menu</h3>
+        </div>
+        <div class="art-vmenublockcontent">
+<ul class="art-vmenu"><li><a href="الصفحه-الرييسيه-2.html" class="active">الصفحه الرئيسيه</a></li><li><a href="Sales.aspx">شراء جهاز</a><ul><li><a href="AllCat.aspx">جديد</a></li><li><a href="All_Used.aspx">مستعمل</a></li></ul></li><li><a href="All_Access_Cat.aspx">إكسسوارات</a></li><li><a href="Main_Login.aspx">الصيانه</a></li><li><a href="للاستفسار.html">للإستفسار</a></li></ul>
+                
+        </div>
+</div><div class="art-block clearfix">
+        <div class="art-blockheader">
+            <h3 class="t">تنويه</h3>
+        </div>
+        <div class="art-blockcontent"><p>هذا الموقع صمم خصيصا للبيع من خلاله وللإستعلام عن 
+            حاله الهاتف إذا كان موجود بالصيانه...ويمكن إستبدال الجهاز القديم بجهاز جديد من 
+            خلال اى فرع من فروع الشركه</p></div>
+</div></div>
+                    </div>
+                </div>
+            </div><footer class="art-footer">
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell" style="width: 20%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 20%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 20%">
+        <p style="text-align: center;"><span style="font-size: 14px; font-weight: bold;">Follow Us in :</span></p>
+    </div><div class="art-layout-cell" style="width: 20%">
+        <p><br></p>
+    </div><div class="art-layout-cell" style="width: 20%">
+        <p><br></p>
+    </div>
+    </div>
+</div>
+<div class="art-content-layout">
+    <div class="art-content-layout-row">
+    <div class="art-layout-cell" style="width: 100%">
+        <p><a href="#" target="_blank" >Facebook</a> | <a href="#" target="_blank" >Twitter</a> | <a href="#" target="_blank" >Instegram</a></p>
+        <p>| Enjoy for shopping With Us |&nbsp;</p>
+    </div>
+    </div>
+</div>
+
+</footer>
+
+    </div>
+    <p class="art-page-footer">
+        <span id="art-footnote-links">| Devolepar :  <a href="https://www.facebook.com/profile.php?id=100009073372238" target="_blank">Abdalrhman M Fahiem</a> |</span>
+    </p>
+    <p class="art-page-footer">
+        <span id="Span1">Web Template Designed By <a href="" target="_blank">Saif</a></span>
+    </p>
+</div>
+    
+    </form>
+    
+</body>
+</html>
